@@ -1,0 +1,2 @@
+pip install qiskit-machine-learning
+https://qiskit.org/documentation/machine-learning/tutorials/03_quantum_kernel.html
